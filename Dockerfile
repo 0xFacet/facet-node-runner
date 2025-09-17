@@ -5,6 +5,9 @@ RUN apk add --no-cache \
     bash \
     curl \
     jq \
+    git \
+    python3 \
+    py3-yaml \
     && rm -rf /var/cache/apk/*
 
 WORKDIR /app
